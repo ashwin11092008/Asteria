@@ -1,0 +1,118 @@
+{
+  "world_name": "Asteria",
+  "world_title": "The Broken Frontier",
+  "coordinate_system": "Approximate metres on the island's X/Z world plane; north is negative Z.",
+  "regions": [
+    {
+      "id": "frostmere",
+      "name": "Frostmere",
+      "position": { "x": -700, "z": -850 },
+      "biome": "snowy pine forest",
+      "settlement_type": "logging village",
+      "control": "independent",
+      "laser_boss_id": null,
+      "identity": "Cold forests, timber cabins, frozen streams and mountain paths.",
+      "landmarks": ["Old Watchtower", "Pineglass Lake", "North Logging Camp"]
+    },
+    {
+      "id": "natsuhara",
+      "name": "Natsuhara",
+      "position": { "x": 0, "z": -900 },
+      "biome": "misty highlands",
+      "settlement_type": "mountain village",
+      "control": "laser",
+      "laser_boss_id": "ren_arak",
+      "identity": "Waterfalls, forested slopes, stone paths and traditional workshops.",
+      "landmarks": ["Three Falls", "Cedar Pass", "Old Workshop"]
+    },
+    {
+      "id": "qamar_oasis",
+      "name": "Qamar Oasis",
+      "position": { "x": 700, "z": -850 },
+      "biome": "arid desert",
+      "settlement_type": "oasis trading town",
+      "control": "laser",
+      "laser_boss_id": "zahra_nadir",
+      "identity": "Dry hills, palm groves, market lanes and water channels.",
+      "landmarks": ["Moonwell", "East Market", "Sunken Garden"]
+    },
+    {
+      "id": "kijani_vale",
+      "name": "Kijani Vale",
+      "position": { "x": -850, "z": -250 },
+      "biome": "savanna grassland",
+      "settlement_type": "farming village",
+      "control": "independent",
+      "laser_boss_id": null,
+      "identity": "Wide grasslands, farms, scattered trees and long views.",
+      "landmarks": ["Acacia Rise", "Windmill Field", "Greenwater Pond"]
+    },
+    {
+      "id": "brambleford",
+      "name": "Brambleford",
+      "position": { "x": -120, "z": -250 },
+      "biome": "temperate countryside",
+      "settlement_type": "river and farming village",
+      "control": "laser",
+      "laser_boss_id": "garrick_voss",
+      "identity": "A river crossing, farms, stone bridges, a mill and a central market.",
+      "landmarks": ["Bramble Bridge", "North Mill", "Old Market Square", "Willowbank Farm"],
+      "prototype_status": "first playable region target"
+    },
+    {
+      "id": "redstone_crossing",
+      "name": "Redstone Crossing",
+      "position": { "x": 700, "z": -250 },
+      "biome": "red canyon badlands",
+      "settlement_type": "mining and railway town",
+      "control": "laser",
+      "laser_boss_id": "bastian_rook",
+      "identity": "Layered red cliffs, dry gullies, old rail structures and mine entrances.",
+      "landmarks": ["Red Arch", "Switchback Station", "Cinder Ridge"]
+    },
+    {
+      "id": "san_paloma",
+      "name": "San Paloma",
+      "position": { "x": -800, "z": 420 },
+      "biome": "tropical coast",
+      "settlement_type": "fishing harbour",
+      "control": "laser",
+      "laser_boss_id": "mara_sol",
+      "identity": "Bright beaches, fishing boats, sea cliffs and a busy harbour.",
+      "landmarks": ["Pelican Pier", "Blueglass Beach", "South Lighthouse"]
+    },
+    {
+      "id": "velmora",
+      "name": "Velmora",
+      "position": { "x": -120, "z": 470 },
+      "biome": "Mediterranean hills",
+      "settlement_type": "hillside village",
+      "control": "independent",
+      "laser_boss_id": null,
+      "identity": "Terraced hills, vineyards, stone houses and narrow walking trails.",
+      "landmarks": ["Bell Tower", "Terrace Road", "Olive Hill"]
+    },
+    {
+      "id": "tembeka_marsh",
+      "name": "Tembeka Marsh",
+      "position": { "x": 600, "z": 480 },
+      "biome": "tropical wetlands",
+      "settlement_type": "marsh settlement",
+      "control": "independent",
+      "laser_boss_id": null,
+      "identity": "Mangroves, reed beds, shallow waterways and wooden walkways.",
+      "landmarks": ["Heron Boardwalk", "Reedwater Camp", "Mangrove Bend"]
+    },
+    {
+      "id": "luma_bay",
+      "name": "Luma Bay",
+      "position": { "x": 120, "z": 1050 },
+      "biome": "coastal urban",
+      "settlement_type": "capital and port city",
+      "control": "laser",
+      "laser_boss_id": "cassian_vale",
+      "identity": "A dense port city with old civic buildings, commercial streets and waterfront districts.",
+      "landmarks": ["Civic Hall", "Old Harbour", "Lantern District", "West Promenade"]
+    }
+  ]
+}
