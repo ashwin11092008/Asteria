@@ -1,0 +1,23 @@
+; Engine configuration file.
+; Asteria — The Broken Frontier
+
+config_version=5
+
+[application]
+
+config/name="Asteria"
+config/description="A stylized open-world action-adventure set in the Broken Frontier."
+run/main_scene="res://scenes/world/brambleford_prototype.tscn"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/window_width_override=1280
+window/size/window_height_override=720
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.42, 0.63, 0.78, 1)
