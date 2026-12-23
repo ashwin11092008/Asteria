@@ -74,9 +74,9 @@ func _create_terrain_mesh() -> ArrayMesh:
 
 
 func _height_at(x: float, z: float, half_size: float) -> float:
-	var edge_x := 1.0 - abs(x) / half_size
-	var edge_z := 1.0 - abs(z) / half_size
-	var island_falloff := clamp(min(edge_x, edge_z) * 4.0, 0.0, 1.0)
+	var edge_x: float = 1.0 - absf(x) / half_size
+	var edge_z: float = 1.0 - absf(z) / half_size
+	var island_falloff: float = clampf(minf(edge_x, edge_z) * 4.0, 0.0, 1.0)
 
 	var broad_height := terrain_noise.get_noise_2d(x, z) * height_scale
 	var detail_height := terrain_noise.get_noise_2d(x + 71.0, z - 29.0) * height_scale * 0.22
