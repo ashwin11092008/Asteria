@@ -1,0 +1,71 @@
+{
+  "faction": {
+    "id": "laser",
+    "name": "LASER",
+    "type": "fictional criminal organization",
+    "public_reputation": "A powerful organization that expanded as central government authority collapsed after the civil war.",
+    "internal_tension": "The six territorial leaders have different priorities and do not fully trust one another."
+  },
+  "leaders": [
+    {
+      "id": "garrick_voss",
+      "name": "Garrick Voss",
+      "territory_id": "brambleford",
+      "role": "Territorial leader",
+      "public_persona": "Polite, controlled and businesslike.",
+      "personality": ["calculating", "possessive", "status-conscious"],
+      "story_function": "Represents control through food distribution and local dependence.",
+      "conflict": "Underestimates the importance of community trust."
+    },
+    {
+      "id": "mara_sol",
+      "name": "Mara Sol",
+      "territory_id": "san_paloma",
+      "role": "Territorial leader",
+      "public_persona": "Charismatic and socially confident.",
+      "personality": ["opportunistic", "persuasive", "restless"],
+      "story_function": "Represents control over harbour commerce and public information.",
+      "conflict": "Values personal freedom more than loyalty to the organization."
+    },
+    {
+      "id": "ren_arak",
+      "name": "Ren Arak",
+      "territory_id": "natsuhara",
+      "role": "Territorial leader",
+      "public_persona": "Reserved, precise and difficult to read.",
+      "personality": ["perfectionist", "patient", "proud"],
+      "story_function": "Represents control over workshops and industrial work.",
+      "conflict": "Believes order matters more than the people affected by it."
+    },
+    {
+      "id": "zahra_nadir",
+      "name": "Zahra Nadir",
+      "territory_id": "qamar_oasis",
+      "role": "Territorial leader",
+      "public_persona": "Calm, observant and formal.",
+      "personality": ["strategic", "cautious", "pragmatic"],
+      "story_function": "Represents control over water access and regional trade.",
+      "conflict": "Questions whether the central leader's decisions are sustainable."
+    },
+    {
+      "id": "bastian_rook",
+      "name": "Bastian Rook",
+      "territory_id": "redstone_crossing",
+      "role": "Territorial leader",
+      "public_persona": "Blunt and intimidating.",
+      "personality": ["stubborn", "impatient", "competitive"],
+      "story_function": "Represents control over mining and industrial resources.",
+      "conflict": "Dislikes negotiation and resents the other leaders' influence."
+    },
+    {
+      "id": "cassian_vale",
+      "name": "Cassian Vale",
+      "territory_id": "luma_bay",
+      "role": "Central leader",
+      "public_persona": "Educated, composed and reassuring.",
+      "personality": ["charismatic", "ambitious", "secretive"],
+      "story_function": "The central antagonist who presents Laser control as a substitute for a collapsed government.",
+      "conflict": "His version of stability depends on keeping the island divided."
+    }
+  ]
+}
