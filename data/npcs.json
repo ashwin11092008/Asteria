@@ -1,0 +1,68 @@
+{
+  "region_id": "brambleford",
+  "simulation_notes": {
+    "approach": "Use lightweight schedules, needs, state machines, relationships and event memories for everyday NPC simulation.",
+    "language_model_policy": "Do not run a separate language model for every NPC. Optional generated dialogue can be added for selected interactions later.",
+    "time_format": "24-hour local game time"
+  },
+  "npcs": [
+    {
+      "id": "daniel_orin",
+      "name": "Daniel Orin",
+      "age": 42,
+      "occupation": "farmer",
+      "home": "Willowbank Farm",
+      "personality": ["patient", "practical", "protective"],
+      "needs": ["food", "rest", "family", "crop_care"],
+      "daily_schedule": [
+        { "time": "06:00", "activity": "prepare_for_work", "location": "Willowbank Farm" },
+        { "time": "07:00", "activity": "farm_work", "location": "North Fields" },
+        { "time": "12:00", "activity": "lunch", "location": "Willowbank Farm" },
+        { "time": "14:00", "activity": "farm_work", "location": "North Fields" },
+        { "time": "18:00", "activity": "family_time", "location": "Willowbank Farm" },
+        { "time": "21:00", "activity": "sleep", "location": "Willowbank Farm" }
+      ],
+      "relationships": [],
+      "memory_events": [],
+      "quest_hooks": ["Can provide food after trust is established."]
+    },
+    {
+      "id": "imani_saye",
+      "name": "Imani Saye",
+      "age": 31,
+      "occupation": "community medic",
+      "home": "Brambleford Clinic",
+      "personality": ["compassionate", "direct", "resourceful"],
+      "needs": ["medical_supplies", "rest", "community_safety"],
+      "daily_schedule": [
+        { "time": "07:00", "activity": "open_clinic", "location": "Brambleford Clinic" },
+        { "time": "08:00", "activity": "treat_patients", "location": "Brambleford Clinic" },
+        { "time": "13:00", "activity": "supply_check", "location": "Clinic Store" },
+        { "time": "15:00", "activity": "visit_residents", "location": "Old Market Square" },
+        { "time": "19:00", "activity": "close_clinic", "location": "Brambleford Clinic" }
+      ],
+      "relationships": [],
+      "memory_events": [],
+      "quest_hooks": ["Can teach the player about local needs and community recovery."]
+    },
+    {
+      "id": "tomas_renn",
+      "name": "Tomas Renn",
+      "age": 49,
+      "occupation": "millwright",
+      "home": "North Mill",
+      "personality": ["inventive", "quiet", "stubborn"],
+      "needs": ["tools", "materials", "work", "quiet"],
+      "daily_schedule": [
+        { "time": "06:30", "activity": "inspect_mill", "location": "North Mill" },
+        { "time": "08:00", "activity": "repair_machinery", "location": "North Mill" },
+        { "time": "12:30", "activity": "lunch", "location": "Mill Yard" },
+        { "time": "13:30", "activity": "repair_machinery", "location": "North Mill" },
+        { "time": "18:30", "activity": "return_home", "location": "Mill Cottage" }
+      ],
+      "relationships": [],
+      "memory_events": [],
+      "quest_hooks": ["Can help restore the village mill and nearby infrastructure."]
+    }
+  ]
+}
