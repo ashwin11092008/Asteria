@@ -75,14 +75,17 @@ func _create_terrain_mesh() -> ArrayMesh:
 
 func _height_at(x: float, z: float, half_size: float) -> float:
 	var distance_ratio: float = Vector2(x, z).length() / half_size
-	var shore_progress: float = clampf((distance_ratio - 0.58) / 0.42, 0.0, 1.0)
-	var eased_shore: float = shore_progress * shore_progress * (3.0 - 2.0 * shore_progress)
-	var island_falloff: float = 1.0 - eased_shore
 
-	var noise_height: float = terrain_noise.get_noise_2d(x, z) * height_scale + 14.0
-	var ocean_floor_height: float = -20.0
+	# Keep a wide central land area above sea level, then blend into the ocean floor.
+	var shore_progress: float = clampf((distance_ratio - 0.70) / 0.26, 0.0, 1.0)
+	var shore_blend: float = shore_progress * shore_progress * (3.0 - 2.0 * shore_progress)
 
-	return noise_height * island_falloff + ocean_floor_height * (1.0 - island_falloff)
+	var broad_height: float = terrain_noise.get_noise_2d(x, z) * height_scale
+	var detail_height: float = terrain_noise.get_noise_2d(x + 71.0, z - 29.0) * height_scale * 0.22
+	var land_height: float = 18.0 + broad_height + detail_height
+	var ocean_floor_height: float = -18.0
+
+	return lerpf(land_height, ocean_floor_height, shore_blend)
 
 
 func _add_vertex(surface: SurfaceTool, point: Vector3) -> void:
@@ -91,12 +94,12 @@ func _add_vertex(surface: SurfaceTool, point: Vector3) -> void:
 
 
 func _color_for_height(height: float) -> Color:
-	if height < 2.5:
+	if height < 2.0:
 		return Color(0.82, 0.74, 0.53)
-	if height < 10.0:
-		return Color(0.32, 0.55, 0.29)
-	if height < 18.0:
-		return Color(0.22, 0.43, 0.24)
+	if height < 13.0:
+		return Color(0.34, 0.56, 0.30)
+	if height < 23.0:
+		return Color(0.23, 0.44, 0.25)
 	return Color(0.48, 0.47, 0.42)
 
 
@@ -140,8 +143,8 @@ func _build_lighting() -> void:
 func _build_camera() -> void:
 	var camera := Camera3D.new()
 	camera.name = "OverviewCamera"
-	camera.position = Vector3(0.0, 155.0, 190.0)
-	camera.rotation_degrees = Vector3(-39.0, 0.0, 0.0)
+	camera.position = Vector3(0.0, 190.0, 220.0)
+	camera.rotation_degrees = Vector3(-43.0, 0.0, 0.0)
 	camera.fov = 58.0
 	camera.current = true
 	add_child(camera)
